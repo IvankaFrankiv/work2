@@ -1,0 +1,52 @@
+a{
+  text-decoration: none;
+color: inherit;
+}
+
+body{
+  font-family: "Inter", sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  color: #0C3E2E;
+}
+
+.f{
+font-family: "Balsamiq Sans", sans-serif;
+font-family: "Manrope", sans-serif;
+font-family: "Kaisei Decol", serif;
+}
+
+
+.container{
+max-width: 1200px;
+margin: 0 auto;
+padding: 0 10px;
+}
+
+.header{
+  background-image: url(../images/header-bg.svg);
+background-repeat: no-repeat;
+background-position: top center;
+}
+
+.header-top{
+  padding-top: 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.menu__list{
+  display: flex;
+  gap: 0 30px;
+  list-style-type: none;
+}
+
+.menu__link{
+  text-transform: uppercase;
+  font-size: 16px;
+  }
+
+  .phone{
+    color: #BB8A52;
+  }
